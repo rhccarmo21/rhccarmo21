@@ -1,136 +1,63 @@
-# Portfólio de Projetos de Ciência de Dados 
+# Roberto Cunha
 
-Este portfólio reúne **92 projetos** de Ciência de Dados aplicados a políticas públicas, economia, educação, saúde, sustentabilidade, mobilidade urbana, bem-estar e análise avançada. Todos os projetos são construídos com dados reais e metodologias robustas.
+**Public Management · Data Science · Applied Artificial Intelligence**
 
----
-
-## 🌐 Economia, Crescimento e Sustentabilidade
-
-1. **mb-green-growth** – Crescimento econômico sustentável  
-2. **mb-economic-structure-vulnerability** – Vulnerabilidade da estrutura econômica  
-3. **mb-trade-economic-growth** – Comércio e crescimento econômico  
-4. **mb-digitalization-growth** – Impacto da digitalização no crescimento  
-5. **ger-econ-environ-decoupling** – Desacoplamento econômico-ambiental  
-6. **mb-sustainable-tradeoffs** – Trade-offs de sustentabilidade  
-7. **mb-inequality-economic-outcomes** – Desigualdade e resultados econômicos  
+[English](#english) · [Português](#português) · [Repository catalog / Catálogo](https://github.com/rhccarmo21?tab=repositories)
 
 ---
 
-## 🌐 Urbanização, Desigualdade e Coesão Social
+## English
 
-8. **mb-urbanization-inequality-cohesion** – Urbanização, desigualdade e coesão  
-9. **mb-urbanization-quality-life** – Urbanização e qualidade de vida  
-10. **urban-inequality-analysis** – Análise de desigualdade urbana  
-11. **urban-vulnerability-index** – Índice de vulnerabilidade urbana  
-12. **sp-urban-mobility-analysis** – Mobilidade urbana em SP  
-13. **smart-urban-mobility** – Mobilidade urbana inteligente  
-14. **lighting-crime-impact** – Impacto da iluminação na criminalidade  
-15. **education-labor-gap** – Lacuna entre educação e mercado de trabalho  
+I work at the intersection of public management, data science and applied AI. My professional interests include evidence-informed public policy, fiscal intelligence, data governance and reproducible research. I hold a degree in Public Management and a postgraduate specialization in Data Science and Big Data, with previous experience in IT operations.
 
----
+### Selected work
 
-## 🌐 Educação, Saúde e Bem-Estar
+| Project | Focus |
+| --- | --- |
+| [Education, Public Spending and Development](https://github.com/rhccarmo21/education-public-spending-development) | International comparative research and data engineering |
+| [Budget Priorities in Brazilian State Capitals](https://github.com/rhccarmo21/brazilian-capital-budget-priorities) | Municipal expenditure and fiscal indicators |
+| [Capital Budget Explorer](https://github.com/rhccarmo21/capital-budget-explorer) | Interactive fiscal intelligence application |
+| [Public Policy Intelligence](https://github.com/rhccarmo21/public-policy-intelligence) | Experimental evidence-grounded AI assistant |
+| [Electricity Access Ranking](https://github.com/rhccarmo21/electricity-access-ranking) | Descriptive research on electricity-access deficits |
 
-16. **mb-education-health-prosperity** – Educação, saúde e prosperidade  
-17. **wellbeing-historical-evolution** – Evolução histórica do bem-estar  
-18. **universal-health-comparison** – Comparação de sistemas de saúde universais  
-19. **health-system-diagnosis** – Diagnóstico de sistemas de saúde  
-20. **ideb-evolution-by-school** – Evolução do IDEB por escola  
-21. **school-dropout-risk** – Risco de evasão escolar  
-22. **educacao-x-rendimento** – Educação vs rendimento  
-23. **family-health-impact** – Impacto da família na saúde  
-24. **wellbeing-index-comparison** – Comparação de índices de bem-estar  
-25. **happiness-determinants** – Determinantes da felicidade  
-26. **intergenerational-mobility** – Mobilidade intergeracional  
-27. **social-spending-poverty** – Gastos sociais e pobreza  
+### Areas of practice
+
+- Public policy, public finance and human development
+- Data acquisition, validation, governance and reproducibility
+- Python, SQL, Linux, Git and analytical workflows
+- Applied AI, evidence retrieval and computational validation
+- Technical documentation and public communication of research
+
+### Portfolio and research standards
+
+This portfolio brings together 96 project repositories as of the December 2026 inventory, ranging from research proposals to implemented studies and applications. Project-specific documentation distinguishes reported verification, planned functionality, data availability and methodological limitations. AI assistance is used transparently in development, analysis and documentation. The portfolio does not claim that every repository contains a completed or independently replicated study.
 
 ---
 
-## 🌐 Políticas Públicas e Governança
+## Português
 
-28. **mb-public-finance-social-development** – Finanças públicas e desenvolvimento social  
-29. **public-contracts-transparency** – Transparência em contratos públicos  
-30. **br-government-spending-transparency** – Transparência de gastos governamentais  
-31. **municipal-spending-comparator** – Comparador de gastos municipais  
-32. **transparencia-gastos-publicos** – Análise de transparência em gastos  
-33. **orcamento-publico-analise** – Análise de orçamento público  
-34. **public-policy-causal-impact** – Impacto causal de políticas públicas  
-35. **modelo-previsao-gastos-saude** – Previsão de gastos em saúde  
-36. **eja-enrollment-decline** – Declínio na matrícula da EJA  
-37. **voter-abstention-comparison** – Comparação de abstenção eleitoral  
-38. **subsidy-impact-modeling** – Modelagem de impacto de subsídios  
-39. **government-metrics-dashboard** – Dashboard de métricas governamentais  
-40. **painel-participacao-social** – Painel de participação social  
-41. **acesso-servicos-basicos** – Acesso a serviços básicos  
+Atuo na interseção entre Gestão Pública, Ciência de Dados e IA aplicada. Meus interesses profissionais incluem políticas públicas orientadas por evidências, inteligência fiscal, governança de dados e pesquisa reprodutível. Sou graduado em Gestão Pública, pós-graduado em Ciência de Dados e Big Data e possuo experiência anterior em operações de TI.
 
----
+### Trabalhos selecionados
 
-## 🌐 Energia, Meio Ambiente e Sustentabilidade
+| Projeto | Ênfase |
+| --- | --- |
+| [Educação, gasto público e desenvolvimento](https://github.com/rhccarmo21/education-public-spending-development) | Pesquisa comparativa internacional e engenharia de dados |
+| [Prioridades orçamentárias das capitais brasileiras](https://github.com/rhccarmo21/brazilian-capital-budget-priorities) | Despesas municipais e indicadores fiscais |
+| [Capital Budget Explorer](https://github.com/rhccarmo21/capital-budget-explorer) | Aplicação interativa de inteligência fiscal |
+| [Public Policy Intelligence](https://github.com/rhccarmo21/public-policy-intelligence) | Assistente experimental de IA fundamentado em evidências |
+| [Acesso à eletricidade](https://github.com/rhccarmo21/electricity-access-ranking) | Pesquisa descritiva sobre déficits de acesso à energia |
 
-42. **energy-sustainability-policy-cn** – Políticas de energia e sustentabilidade  
-43. **climate-energy-monitor** – Monitoramento de clima e energia  
-44. **mb-climate-change-development** – Mudanças climáticas e desenvolvimento  
-45. **br-environmental-impact-tracker** – Rastreador de impacto ambiental  
-46. **environmental-risk-mapping** – Mapeamento de risco ambiental  
-47. **mb-energy-sustainable-development** – Energia e desenvolvimento sustentável  
+### Áreas de atuação
 
----
+- Políticas públicas, finanças públicas e desenvolvimento humano
+- Aquisição, validação, governança e reprodutibilidade de dados
+- Python, SQL, Linux, Git e fluxos analíticos
+- IA aplicada, recuperação de evidências e validação computacional
+- Documentação técnica e comunicação pública da ciência
 
-## 🌐 Tecnologia, Modelagem Avançada e Machine Learning
+### Portfólio e padrões de pesquisa
 
-48. **item-recommendation-model** – Recomendador de itens simples  
-49. **product-demand-forecast** – Previsão de demanda de produtos  
-50. **hybrid-recommender-system** – Sistema de recomendação híbrido  
-51. **credit-risk-xai** – Risco de crédito com Explainable AI  
-52. **multivariate-lstm-forecast** – Previsão multivariada com LSTM  
-53. **fraud-detection-autoencoder** – Detecção de fraude com autoencoders  
-54. **causal-inference-ml** – Inferência causal com ML  
-55. **fake-news-classifier** – Classificador de fake news  
-56. **review-sentiment-analysis** – Análise de sentimento em reviews  
-57. **financial-market-analysis** – Análise de mercados financeiros  
+O acervo reúne 96 repositórios de projetos no inventário de dezembro de 2026, desde propostas de investigação até estudos e aplicações implementados. A documentação específica distingue verificações relatadas, funcionalidades planejadas, disponibilidade de dados e limitações metodológicas. O uso de IA no desenvolvimento, análise e documentação é explicitado. Nem todos os repositórios representam pesquisas concluídas ou replicadas independentemente.
 
----
-
-## 🌐 Indicadores Sociais, Mobilidade e Dados Municipais
-
-58. **local-economics-forecast** – Previsão econômica local  
-59. **municipal-inequality-investment** – Investimento e desigualdade municipal  
-60. **health-spending-transparency** – Transparência de gastos em saúde  
-61. **sp-public-transport-optimization** – Otimização do transporte público em SP  
-62. **br-public-health-monitoring** – Monitoramento da saúde pública  
-63. **municipality-profile-tool** – Ferramenta de perfil municipal  
-64. **public-data-dashboard** – Dashboard de dados públicos  
-65. **fiscal-scenario-simulator** – Simulador de cenários fiscais  
-66. **electricity-access-ranking** – Ranking de acesso à eletricidade  
-67. **household-education-distribution** – Distribuição de educação por domicílio  
-68. **health-coverage-map** – Mapas de cobertura de saúde  
-69. **neighborhood-income-analysis** – Análise de renda por bairro  
-70. **sp-education-performance-dashboard** – Dashboard de desempenho educacional em SP  
-71. **school-dropout-map** – Mapa de evasão escolar  
-72. **public-service-distance** – Distância a serviços públicos  
-
----
-
-## 🌐 Outros Projetos Relevantes
-
-73. **urban-transport-mobility-cn** – Mobilidade urbana na China  
-74. **ecommerce-consumption-trends-cn** – Tendências de consumo e-commerce na China  
-75. **wellbeing-vs-free-market** – Bem-estar vs economia de mercado  
-76. **finland-basic-income-pilot** – Experimento de renda básica na Finlândia  
-77. **gender-family-equality** – Gênero e igualdade familiar  
-78. **labor-social-protection** – Trabalho e proteção social  
-79. **universal-health-comparison** – Comparação de sistemas de saúde  
-80. **government-metrics-dashboard** – Dashboard de métricas governamentais  
-81. **environmental-risk-mapping** – Mapeamento de risco ambiental  
-82. **smart-urban-mobility** – Mobilidade urbana inteligente  
-83. **educacao-x-rendimento** – Educação x rendimento  
-84. **avaliacao-politicas-publicas** – Avaliação de políticas públicas  
-85. **painel-participacao-social** – Painel de participação social  
-86. **acesso-servicos-basicos** – Acesso a serviços básicos  
-87. **desigualdade-digital-brasil** – Desigualdade digital no Brasil  
-88. **urban-vulnerability-index** – Índice de vulnerabilidade urbana  
-89. **health-system-diagnosis** – Diagnóstico de sistemas de saúde  
-90. **school-dropout-risk** – Risco de evasão escolar  
-91. **municipality-profile-tool** – Ferramenta de perfil municipal  
-92. **indicadores-educacao-municipal** – Indicadores educacionais municipais  
-
+[Explore the full portfolio / Explore o portfólio completo](https://github.com/rhccarmo21?tab=repositories)
