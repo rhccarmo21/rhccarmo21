@@ -1,83 +1,118 @@
-# Roberto da Cunha
+<h1 align="center">Roberto da Cunha</h1>
 
-**Public Management · Data Science · Applied Artificial Intelligence**
+<p align="center">
+  <strong>Public Management &nbsp;·&nbsp; Public Finance &nbsp;·&nbsp; Data Science &nbsp;·&nbsp; Applied AI</strong>
+</p>
 
-[English](#english) · [Português](#português) · [Project status / Situação dos projetos](#project-status--situação-dos-projetos) · [Repository catalog / Catálogo](https://github.com/rhccarmo21?tab=repositories)
-
----
+<p align="center">
+  <a href="#english">English</a> &nbsp; / &nbsp; <a href="#português">Português</a> &nbsp; / &nbsp; <a href="#portfolio">Portfolio · 96</a> &nbsp; / &nbsp; <a href="https://github.com/rhccarmo21?tab=repositories">Repositories</a>
+</p>
 
 ## English
 
-I work at the intersection of public management, data science and applied AI. My professional interests include evidence-informed public policy, fiscal intelligence, data governance and reproducible research. I hold a degree in Public Management and a postgraduate specialization in Data Science and Big Data, with previous experience in IT operations.
+I use data science to study how governments spend public money and how the choice of indicators shapes policy decisions. My current focus is **municipal budgeting in Brazil**.
 
-### Selected work
+I hold a degree in Public Management and a postgraduate specialization in Data Science and Big Data. My background in IT operations informs how I document data sources, test software and check whether results can be reproduced.
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| [Education, Public Spending and Development](https://github.com/rhccarmo21/education-public-spending-development) | International comparative research and data engineering | Advanced development |
-| [Budget Priorities in Brazilian State Capitals](https://github.com/rhccarmo21/brazilian-capital-budget-priorities) | Municipal expenditure and fiscal indicators | Advanced development |
-| [Capital Budget Explorer](https://github.com/rhccarmo21/capital-budget-explorer) | Interactive fiscal intelligence application | Final validation |
-| [Public Policy Intelligence](https://github.com/rhccarmo21/public-policy-intelligence) | Experimental evidence-grounded AI assistant | Advanced development |
-| [Electricity Access Ranking](https://github.com/rhccarmo21/electricity-access-ranking) | Descriptive research on electricity-access deficits | Completed study |
-| [Municipal Spending Comparator](https://github.com/rhccarmo21/municipal-spending-comparator) | Pilot municipal expenditure analysis | Advanced development |
+### [Budget priorities in Brazilian state capitals](https://github.com/rhccarmo21/brazilian-capital-budget-priorities)
 
-### Areas of practice
+> **How much can a city’s ranking by spending per resident change when only the population estimate changes?**
 
-- Public policy, public finance and human development
-- Data acquisition, validation, governance and reproducibility
-- Python, SQL, Linux, Git and analytical workflows
-- Applied AI, evidence retrieval and computational validation
-- Technical documentation and public communication of research
+The study compares expenditure across Brazil’s 26 state capitals in 2024. It measures each government function’s share of total liquidated expenditure, then recalculates spending per resident using population figures from IBGE and municipal accounts filed with the Brazilian Treasury (SICONFI/DCA).
 
-### Portfolio and research standards
+- [Data processing](https://github.com/rhccarmo21/brazilian-capital-budget-priorities/blob/main/scripts/build_capital_analytics.py) · Python, decimal arithmetic and PyArrow for fiscal reconciliation and Parquet output.
+- [Comparative analysis](https://github.com/rhccarmo21/brazilian-capital-budget-priorities/blob/main/scripts/compare_capitals.py) · Rank changes, weighted averages and Pearson and Spearman correlations, and charts in Matplotlib.
+- [Reproduction guide](https://github.com/rhccarmo21/brazilian-capital-budget-priorities/blob/main/docs/REPRODUCTION.md) · The project reports 35 passing tests and 25 byte-identical files on a second computer. The public `pytest` suite uses sample data. Full reproduction requires archived inputs.
 
-This portfolio brings together 96 project repositories as of the December 2026 inventory, ranging from research proposals to implemented studies and applications. Project-specific documentation distinguishes reported verification, planned functionality, data availability and methodological limitations. AI assistance is used transparently in development, analysis and documentation. The portfolio does not claim that every repository contains a completed or independently replicated study.
+#### [Capital Budget Explorer](https://github.com/rhccarmo21/capital-budget-explorer)
+
+This local application lets readers explore spending by region and function. It offers a standalone HTML interface and a local HTTP API. Final validation is underway.
+
+### More selected work
+
+#### [Electricity Access Ranking](https://github.com/rhccarmo21/electricity-access-ranking)
+
+**Where is the access gap greatest?** In 2024, South Sudan had the lowest access rate (5.4%), while Nigeria had the most people without electricity (87.2 million). [Python analysis](https://github.com/rhccarmo21/electricity-access-ranking/blob/main/src/analyze.py)
+
+#### [Education, Public Spending and Development](https://github.com/rhccarmo21/education-public-spending-development)
+
+**How are education spending, secondary enrollment and economic development related?** The panel uses World Bank data and spans 217 economies from 2000 to 2023. Comparisons use common periods and preserve missing values.
+
+#### [Public Policy Intelligence](https://github.com/rhccarmo21/public-policy-intelligence)
+
+**How can a fiscal assistant check its answers?** This prototype combines lexical retrieval, structured queries, a local language model and deterministic checks. Evaluation is limited to developer-designed cases.
+
+#### [Municipal Spending Comparator](https://github.com/rhccarmo21/municipal-spending-comparator)
+
+**When are local spending profiles comparable?** The proposed method aligns fiscal classifications and population denominators. Public verification of the implementation is pending.
+
+---
+
+**Research practice** · I use AI assistance in development, analysis and documentation. Each project describes its scope and the evidence available for review.
 
 ---
 
 ## Português
 
-Atuo na interseção entre Gestão Pública, Ciência de Dados e IA aplicada. Meus interesses profissionais incluem políticas públicas orientadas por evidências, inteligência fiscal, governança de dados e pesquisa reprodutível. Sou graduado em Gestão Pública, pós-graduado em Ciência de Dados e Big Data e possuo experiência anterior em operações de TI.
+Uso Ciência de Dados para investigar como os governos aplicam os recursos públicos e como a escolha dos indicadores influencia decisões de política pública. Meu foco atual é o **orçamento municipal brasileiro**.
 
-### Trabalhos selecionados
+Sou graduado em Gestão Pública, pós-graduado em Ciência de Dados e Big Data e tenho experiência em operações de TI. Essa experiência orienta a forma como documento as fontes, testo o software e verifico se os resultados podem ser reproduzidos.
 
-| Projeto | Ênfase | Situação |
-| --- | --- | --- |
-| [Educação, gasto público e desenvolvimento](https://github.com/rhccarmo21/education-public-spending-development) | Pesquisa comparativa internacional e engenharia de dados | Desenvolvimento avançado |
-| [Prioridades orçamentárias das capitais brasileiras](https://github.com/rhccarmo21/brazilian-capital-budget-priorities) | Despesas municipais e indicadores fiscais | Desenvolvimento avançado |
-| [Capital Budget Explorer](https://github.com/rhccarmo21/capital-budget-explorer) | Aplicação interativa de inteligência fiscal | Validação final |
-| [Public Policy Intelligence](https://github.com/rhccarmo21/public-policy-intelligence) | Assistente experimental de IA fundamentado em evidências | Desenvolvimento avançado |
-| [Acesso à eletricidade](https://github.com/rhccarmo21/electricity-access-ranking) | Pesquisa descritiva sobre déficits de acesso à energia | Estudo concluído |
-| [Comparador de despesas municipais](https://github.com/rhccarmo21/municipal-spending-comparator) | Piloto de análise de despesas municipais | Desenvolvimento avançado |
+### [Prioridades orçamentárias das capitais brasileiras](https://github.com/rhccarmo21/brazilian-capital-budget-priorities)
 
-### Áreas de atuação
+> **Quanto pode mudar a posição de uma capital no ranking de despesas por habitante se trocarmos apenas a estimativa de população?**
 
-- Políticas públicas, finanças públicas e desenvolvimento humano
-- Aquisição, validação, governança e reprodutibilidade de dados
-- Python, SQL, Linux, Git e fluxos analíticos
-- IA aplicada, recuperação de evidências e validação computacional
-- Documentação técnica e comunicação pública da ciência
+O estudo compara as despesas das 26 capitais estaduais em 2024. Calcula a participação de cada função de governo na despesa total liquidada e refaz o cálculo por habitante com duas referências populacionais, a do IBGE e a informada na Declaração das Contas Anuais (DCA) do SICONFI.
 
-### Portfólio e padrões de pesquisa
+- [Processamento dos dados](https://github.com/rhccarmo21/brazilian-capital-budget-priorities/blob/main/scripts/build_capital_analytics.py) · Conciliação fiscal em Python, cálculos monetários com Decimal e gravação de arquivos Parquet com PyArrow.
+- [Análise comparativa](https://github.com/rhccarmo21/brazilian-capital-budget-priorities/blob/main/scripts/compare_capitals.py) · Mudanças de posição no ranking, médias ponderadas, correlações de Pearson e Spearman e gráficos com Matplotlib.
+- [Guia de reprodução](https://github.com/rhccarmo21/brazilian-capital-budget-priorities/blob/main/docs/REPRODUCTION.md) · O projeto registra 35 testes aprovados e 25 arquivos reproduzidos de forma idêntica em um segundo computador. Os testes públicos com `pytest` usam amostras. A reprodução integral depende dos arquivos originais preservados.
 
-O acervo reúne 96 repositórios de projetos no inventário de dezembro de 2026, desde propostas de investigação até estudos e aplicações implementados. A documentação específica distingue verificações relatadas, funcionalidades planejadas, disponibilidade de dados e limitações metodológicas. O uso de IA no desenvolvimento, análise e documentação é explicitado. Nem todos os repositórios representam pesquisas concluídas ou replicadas independentemente.
+#### [Capital Budget Explorer](https://github.com/rhccarmo21/capital-budget-explorer)
+
+A aplicação permite explorar os dados do estudo por região e função de governo. Está em validação final e oferece uma versão em HTML independente e outra com API HTTP local.
+
+### Outros trabalhos selecionados
+
+#### [Acesso à eletricidade](https://github.com/rhccarmo21/electricity-access-ranking)
+
+**Onde o déficit é maior?** Em 2024, o Sudão do Sul teve a menor taxa de acesso (5,4%) e a Nigéria, o maior número de pessoas sem eletricidade (87,2 milhões). [Análise em Python](https://github.com/rhccarmo21/electricity-access-ranking/blob/main/src/analyze.py)
+
+#### [Educação, gasto público e desenvolvimento](https://github.com/rhccarmo21/education-public-spending-development)
+
+**Como se relacionam gasto em educação, matrícula no ensino secundário e desenvolvimento econômico?** O painel reúne dados do Banco Mundial sobre 217 economias de 2000 a 2023. As comparações usam períodos comuns e preservam os dados ausentes.
+
+#### [Public Policy Intelligence](https://github.com/rhccarmo21/public-policy-intelligence)
+
+**Como verificar as respostas de um assistente fiscal?** O protótipo combina busca lexical, consultas estruturadas, um modelo de linguagem local e verificações determinísticas. A avaliação se limita a casos elaborados pelo desenvolvedor.
+
+#### [Comparador de despesas municipais](https://github.com/rhccarmo21/municipal-spending-comparator)
+
+**Quando é válido comparar despesas municipais?** A proposta prevê harmonizar classificações fiscais e bases populacionais. A implementação ainda precisa ser verificada no repositório público.
 
 ---
 
-## Project status / Situação dos projetos
+**Prática de pesquisa** · Uso IA como apoio no desenvolvimento, na análise e na documentação. Cada projeto apresenta seu escopo e as evidências disponíveis para avaliação.
 
-**Portfolio inventory / Inventário do portfólio — 2026-12-15**
+---
+
+## Portfolio
+
+<details>
+<summary>Project status / Situação dos projetos · 96 repositórios · 2026-12-15</summary>
 
 | Stage / Etapa | Projects / Projetos |
 | --- | ---: |
 | Completed descriptive study / Estudo descritivo concluído | 1 |
-| In development / Em desenvolvimento | 16 |
+| Final validation / Validação final | 1 |
+| Advanced development / Desenvolvimento avançado | 4 |
+| Other development stages / Outras etapas de desenvolvimento | 11 |
 | Early stage / Fase inicial | 79 |
 | **Total** | **96** |
 
-The development category includes one project pending final validation, four in advanced development and eleven at other stages of implementation. This provisional inventory reflects local project evidence and previous delivery records, not a new independent replication or verification of all published repositories. Public repositories may not yet contain all local deliverables. Completion refers to a defined delivery scope, not independent scientific certification.
+The 16 projects in development include one in final validation, four in advanced development and eleven at other stages. This inventory reflects local records. Public releases may contain fewer materials. Completion refers to the stated scope. Independent replication is assessed separately.
 
-A categoria em desenvolvimento inclui um projeto em validação final, quatro em desenvolvimento avançado e onze em outras etapas de implementação. Este inventário provisório considera as evidências locais e o histórico de entregas, não uma nova replicação independente nem a verificação integral de todos os repositórios públicos. Os repositórios públicos podem ainda não conter todos os produtos locais. Conclusão refere-se a um escopo de entrega definido, não a uma certificação científica independente.
+Dos 16 projetos em desenvolvimento, um está em validação final, quatro em desenvolvimento avançado e onze em outras etapas. O inventário reflete os registros locais. Parte dos materiais pode estar ausente das versões públicas. A conclusão refere-se ao escopo definido. A replicação independente é avaliada separadamente.
 
 ### Completed study / Estudo concluído
 
@@ -108,8 +143,7 @@ A categoria em desenvolvimento inclui um projeto em validação final, quatro em
 - [mb-urbanization-quality-life](https://github.com/rhccarmo21/mb-urbanization-quality-life)
 - [municipality-profile-tool](https://github.com/rhccarmo21/municipality-profile-tool)
 
-<details>
-<summary>Early stage / Fase inicial — 79 projects / projetos</summary>
+### Early stage / Fase inicial — 79 projects / projetos
 
 - [acesso-servicos-basicos](https://github.com/rhccarmo21/acesso-servicos-basicos)
 - [avaliacao-politicas-publicas](https://github.com/rhccarmo21/avaliacao-politicas-publicas)
