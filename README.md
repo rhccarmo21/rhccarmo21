@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="#english">English</a> &nbsp; / &nbsp; <a href="#português">Português</a> &nbsp; / &nbsp; <a href="#portfolio">Portfolio · 96</a> &nbsp; / &nbsp; <a href="https://github.com/rhccarmo21?tab=repositories">Repositories</a>
+  <a href="#english">English</a> &nbsp; / &nbsp; <a href="#português">Português</a> &nbsp; / &nbsp; <a href="#portfolio">Research portfolio · 96</a> &nbsp; / &nbsp; <a href="software/README.md">Software</a> &nbsp; / &nbsp; <a href="https://github.com/rhccarmo21?tab=repositories">Repositories</a>
 </p>
 
 ## English
@@ -93,6 +93,16 @@ A aplicação permite explorar os dados do estudo por região e função de gove
 ---
 
 **Prática de pesquisa** · Uso IA como apoio no desenvolvimento, na análise e na documentação. Cada projeto apresenta seu escopo e as evidências disponíveis para avaliação.
+
+---
+
+## Independent software / Desenvolvimento independente de software
+
+[**UrbanMind Software — Product catalog / Catálogo de aplicativos**](software/README.md)
+
+A separate initiative for personal mobile, desktop and web applications, distinct from the public policy and data science research portfolio. Projects are documented with their actual maturity and test coverage.
+
+Uma iniciativa separada para aplicativos pessoais de celular, desktop e web, distinta do portfólio de ciência de dados e políticas públicas. Os projetos são documentados conforme sua maturidade e os testes efetivamente realizados.
 
 ---
 
